@@ -1,0 +1,172 @@
+station_id,station_name,line_color
+
+1, Shaheed Sthal (New Bus Adda), red
+2, Hindon River, red
+3, Arthala, red
+4, Mohan Nagar, red
+5, Shyam Park, red
+6, Major Mohit Sharma Rajendra Nagar, red
+7, Raj Bagh, red
+8, Shaheed Nagar, red
+9, Dilshad Garden, red
+10, Jhilmil, red
+11, Mansarovar Park, red
+12, Shahdara, red
+13, Welcome, red
+14, Seelampur, red
+15, Shastri Park, red
+16, Kashmere Gate, red
+17, Tis Hazari, red
+18, Pul Bangash, red
+19, Pratap Nagar, red
+20, Shastri Nagar, red
+21, Inderlok, red
+22, Kanhaiya Nagar, red
+23, Keshav Puram, red
+24, Netaji Subhash Place, red
+25, Kohat Enclave, red
+26, Pitam Pura, red
+27, Rohini East, red
+28, Rohini West, red
+29, Rithala, red
+
+30, Samaypur Badli, yellow
+31, Rohini Sector 18-19, yellow
+32, Haiderpur Badli Mor, yellow
+33, Jahangirpuri, yellow
+34, Adarsh Nagar, yellow
+35, Azadpur, yellow
+36, Model Town, yellow
+37, Guru Tegh Bahadur Nagar, yellow
+38, Chawri Bazar, yellow
+39, Jama Masjid, yellow
+40, New Delhi, yellow
+41, Rajiv Chowk, yellow
+42, Patel Chowk, yellow
+43, Central Secretariat, yellow
+44, Udyog Bhawan, yellow
+45, Rashtrapati Bhavan, yellow
+46, Lok Kalyan Marg, yellow
+47, Lodhi Gardens, yellow
+48, Jorbagh, yellow
+49, Safdarjung Tomb, yellow
+50, Sultanpur, yellow
+51, Ghitorni, yellow
+52, Arjan Garh, yellow
+53, Guru Dronacharya, yellow
+54, Sikandarpur, yellow
+55, MG Road, yellow
+56, IFFCO Chowk, yellow
+57, Huda City Centre, yellow
+
+58, Dwarka Sector 21, blue
+59, Dwarka Sector 8, blue
+60, Dwarka Sector 9, blue
+61, Dwarka Sector 10, blue
+62, Dwarka Sector 11, blue
+63, Dwarka Sector 12, blue
+64, Dwarka Sector 13, blue
+65, Dwarka Sector 14, blue
+66, Dwarka, blue
+67, Dwarka Mor, blue
+68, Nawada, blue
+69, Uttam Nagar West, blue
+70, Uttam Nagar East, blue
+71, Janakpuri West, blue
+72, Janakpuri East, blue
+73, Noida Sector 61, blue
+74, Noida Sector 59, blue
+75, Noida Sector 62, blue
+76, Noida Electronic City, blue
+
+77, New Delhi-Airport Express, orange
+78, Shivaji Stadium, orange
+79, Dhaula Kuan, orange
+80, Delhi Aerocity, orange
+81, IGI Airport, orange
+82, Dwarka Sector 21, orange
+
+83, Inderlok, green
+84, Ashok Park Main, green
+85, Punjabi Bagh, green
+86, Shivaji Park, green
+87, Madipur, green
+88, Paschim Vihar (East), green
+89, Paschim Vihar (West), green
+90, Peeragarhi, green
+91, Udyog Nagar, green
+92, Moti Nagar, green
+93, Kirti Nagar, green
+94, Satguru Ram Singh Marg, green
+95, Ashok Park Main, green
+96, Inderlok, green
+
+97, Kashmere Gate, violet
+98, Mandi House, violet
+99, Janpath, violet
+100, Central Secretariat, violet
+101, Khan Market, violet
+102, Jangpura, violet
+103, Lajpat Nagar, violet
+104, Moolchand, violet
+105, Kailash Colony, violet
+106, Nehru Place, violet
+107, Kalkaji Mandir, violet
+108, Okhla, violet
+109, Sukhdev Vihar, violet
+110, Jamia Millia Islamia, violet
+111, Batla House, violet
+112, Jasola Vihar Shaheen Bagh, violet
+113, Kalindi Kunj, violet
+114, Okhla Bird Sanctuary, violet
+115, Botanical Garden, violet
+
+116, Majlis Park, pink
+117, Azadpur, pink
+118, Shalimar Bagh, pink
+119, Netaji Subhash Place, pink
+120, Rajouri Garden, pink
+121, Mayur Vihar Phase 1, pink
+122, Anand Vihar, pink
+123, Karkarduma, pink
+124, Lajpat Nagar, pink
+125, INA, pink
+126, Kalkaji Mandir, pink
+127, Okhla, pink
+128, Sukhdev Vihar, pink
+129, Jamia Millia Islamia, pink
+130, Batla House, pink
+131, Jasola Vihar Shaheen Bagh, pink
+132, Kalindi Kunj, pink
+133, Okhla Bird Sanctuary, pink
+134, Botanical Garden, pink
+
+135, Janakpuri West, magenta
+136, Janakpuri East, magenta
+137, Tilak Nagar, magenta
+138, Subhash Nagar, magenta
+139, Rajouri Garden, magenta
+140, Ramesh Nagar, magenta
+141, Moti Nagar, magenta
+142, Kirti Nagar, magenta
+143, Shadipur, magenta
+144, Patel Nagar, magenta
+145, Ashok Park Main, magenta
+146, Punjabi Bagh West, magenta
+147, Punjabi Bagh East, magenta
+148, Paschim Vihar (West), magenta
+149, Paschim Vihar (East), magenta
+150, Peeragarhi, magenta
+151, Udyog Nagar, magenta
+152, Keshav Puram, magenta
+153, Netaji Subhash Place, magenta
+154, Kohat Enclave, magenta
+155, Pitam Pura, magenta
+156, Rohini East, magenta
+157, Rohini West, magenta
+158, Rithala, magenta
+
+159, Dwarka Sector 25, grey
+160, Najafgarh, grey
+161, Nangli, grey
+162, Dwarka Sector 21, grey
